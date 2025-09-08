@@ -1,0 +1,6 @@
+streamlit
+pyngrok
+plotly
+pandas
+requests 
+huggingface_hub[inference]
